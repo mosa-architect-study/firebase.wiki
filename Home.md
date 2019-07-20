@@ -1,4 +1,15 @@
 Welcome to the firebase wiki!
 
+## はじめに
+
+`npm install -g firebase-tools`  
+`firebase login`  
+`firebase init`  
+好きなサービスを選択  
+visit -> https://console.firebase.google.com  
+`firebase deploy`  
+`firebase open`
+
+
 参考文献  
 https://firebase.google.com/docs/cli/
