@@ -14,4 +14,5 @@ visit -> https://console.firebase.google.com
 
 参考文献  
 https://firebase.google.com/docs/cli/  
-https://www.topgate.co.jp/firebase01-what-is-firebase
+https://www.topgate.co.jp/firebase01-what-is-firebase  
+https://www.topgate.co.jp/firebase04-firebase-hosting-deploy-website
