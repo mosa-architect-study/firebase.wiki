@@ -9,7 +9,8 @@ Welcome to the firebase wiki!
 visit -> https://console.firebase.google.com  
 `firebase deploy`  
 `firebase open`
-
+  
+かんたん！！！！！！！！！！！１
 
 参考文献  
 https://firebase.google.com/docs/cli/
